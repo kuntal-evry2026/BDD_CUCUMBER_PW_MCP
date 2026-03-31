@@ -10,7 +10,6 @@ Given('user is on the login page', async function () {
 });
 
 Given('user able to click on login button', async function () {
-  await loginPage.waitForLoginButton();
   await loginPage.clickLoginButton();
 });
 
