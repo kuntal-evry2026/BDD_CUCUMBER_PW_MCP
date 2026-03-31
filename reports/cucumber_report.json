@@ -1,0 +1,522 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "products-test;add-to-cart",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Add to cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1394350299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user navigates to the application",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2325896700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User enter the Email as \"demo09@tirehub.com\"",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24872000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User enter the password as \"epicor\"",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30244800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "user clicks on login button",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3513221199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "user searches for \"GOODYEAR\"",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 33754300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user clicks on search button",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3346466800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "user clicks on the first product from the search result",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1499280899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "user clicks on add to cart button",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2487473799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "user should see the product in the cart",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4167971999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 431888799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@addtocart",
+            "line": 6
+          },
+          {
+            "name": "@smoke",
+            "line": 6
+          },
+          {
+            "name": "@reg",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "products-test;add-to-cart",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Add to cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1387500800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user navigates to the application",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3749397700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User enter the Email as \"demo1670@tirehub.com\"",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28183899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User enter the password as \"epicor\"",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24430200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "user clicks on login button",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3171872800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "user searches for \"VANTAGE UHP\"",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35320100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user clicks on search button",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5306167999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "user clicks on the first product from the search result",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1221215299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "user clicks on add to cart button",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3026497900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "user should see the product in the cart",
+            "match": {
+              "location": "src\\test\\steps\\addToCartStep.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4740517300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 312422300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@addtocart",
+            "line": 6
+          },
+          {
+            "name": "@smoke",
+            "line": 6
+          },
+          {
+            "name": "@reg",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "products-test",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Products Test",
+    "tags": [],
+    "uri": "src\\test\\features\\addToCart.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;successful-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 728055700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3613375900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User enters username \"demo09@tirehub.com\"",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 43473999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User enters password \"epicor\"",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35940200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User clicks on login button",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2735828000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "User should be navigated to the dashboard",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1015420999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 263582599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;login-with-invalid-username",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "Login with invalid username",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 637985600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3108056699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "User enters username \"wronguser@tirehub.com\"",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23851099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "User enters password \"epicor\"",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31685300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "User clicks on login button",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1314797600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "Login should fail",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 169966600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 248572400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login functionality",
+    "tags": [],
+    "uri": "src\\test\\features\\login.feature"
+  }
+]
