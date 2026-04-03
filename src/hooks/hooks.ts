@@ -18,7 +18,7 @@ Before(async function () {
 
 After(async function ({ result, pickle }) {
   try {
-    // ✅ FIXED condition
+    //  FIXED condition
     if (result?.status === 'FAILED') {
       const img = await pageFixture.page.screenshot();
       await this.attach(img, 'image/png');
@@ -27,7 +27,7 @@ After(async function ({ result, pickle }) {
     console.log('Screenshot failed:', err);
   }
 
-  // ✅ Safe close
+  //  Safe close
   await pageFixture.page?.close();
   await browser?.close();
 });

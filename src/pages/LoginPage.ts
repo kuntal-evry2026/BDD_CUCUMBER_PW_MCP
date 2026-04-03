@@ -1,52 +1,29 @@
-import { Page, expect } from '@playwright/test';
-import { BasePage } from './BasePage';
+import { Locator, Page } from '@playwright/test';
 
-export class LoginPage extends BasePage {
-  private emailField = '#email';
-  private passwordField = '#pass';
-  private loginButton = '#send2';
-  private errorMessage = '.message-error.error.message';
+export class LoginPage {
+  constructor(private page: Page) {}
 
-  // ✅ better than URL
-  private dashboardElement = 'input[placeholder*="Search"]';
-
-  constructor(page: Page) {
-    super(page);
+  get usernameField(): Locator {
+    return this.page.locator('#user-name');
   }
 
-  async navigateToLogin(baseUrl: string) {
-    await this.goto(baseUrl);
-
-    // ✅ ensure login page loaded
-    await this.waitForElement(this.emailField);
+  get passwordField(): Locator {
+    return this.page.locator('#password');
   }
 
-  async enterEmail(email: string) {
-    await this.fillField(this.emailField, email);
+  get loginButton(): Locator {
+    return this.page.locator('#login-button');
   }
 
-  async enterPassword(password: string) {
-    await this.fillField(this.passwordField, password);
+  get errorMessage(): Locator {
+    return this.page.locator('[data-test="error"]');
   }
 
-  async clickLoginButton() {
-    await this.clickElement(this.loginButton);
+  get productsTitle(): Locator {
+    return this.page.locator('.title');
   }
 
-  async verifyDashboardNavigation() {
-    // ✅ DO NOT wait exact URL
-    await this.waitForElement(this.dashboardElement);
-  }
-
-  async verifyLoginFailure() {
-    await expect(this.getElement(this.errorMessage)).toBeVisible({
-      timeout: 10000
-    });
-  }
-
-  async login(email: string, password: string) {
-    await this.enterEmail(email);
-    await this.enterPassword(password);
-    await this.clickLoginButton();
+  get inventoryContainer(): Locator {
+    return this.page.locator('#inventory_container');
   }
 }

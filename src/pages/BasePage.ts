@@ -15,15 +15,13 @@ export class BasePage {
 
   async fillField(selector: string, value: string) {
     const element = this.page.locator(selector);
-
-    await element.waitFor({ state: 'visible', timeout: 60000 }); // ✅ FIX
+    await element.waitFor({ state: 'visible', timeout: 60000 }); 
     await element.fill(value);
   }
 
   async clickElement(selector: string) {
     const element = this.page.locator(selector);
-
-    await element.waitFor({ state: 'visible', timeout: 60000 }); // ✅ FIX
+    await element.waitFor({ state: 'visible', timeout: 60000 }); 
     await element.click();
   }
 
